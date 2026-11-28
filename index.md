@@ -10,7 +10,7 @@ translation_key: simple-snake-home
 permalink: /
 ---
 
-![{{ site.title }} logo]({{ site.logo | relative_url }})
+![SimpleSnake App](/pages/images/app-screenshot.png)
 
 **Can you teach a computer to beat your high score at Snake?**
 
