@@ -10,6 +10,8 @@ author_profile: true
 
 ## [Unreleased]
 
+## [0.4.4] - 2026-11-28 @ 14:31
+
 ### Added
 
 - Screenshot of the SimpleSnake app.
