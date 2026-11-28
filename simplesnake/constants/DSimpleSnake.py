@@ -3,11 +3,11 @@ from typing import Final
 
 class DSimpleSnake:
     # Release and installation tools read these literal values without importing us.
-    VERSION: Final[str] = "0.4.5"
+    VERSION: Final[str] = "0.4.6"
     CMDB_TYPE: Final[str] = "application"
     CMDB_SUBTYPE: Final[str] = "Application"
     CMDB_SUPPLIER: Final[str] = "Nadim-Daniel"
-    CMDB_CODENAME: Final[str] = "Vector"
+    CMDB_CODENAME: Final[str] = "Weights"
     CMDB_COMPONENTS = (("localization", "simplesnake/interface/Localizer.py"),)
     CMDB_DATABASES = ()
     CMDB_NETWORK: Final[tuple] = ()
