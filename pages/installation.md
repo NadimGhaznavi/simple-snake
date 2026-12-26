@@ -4,11 +4,13 @@ lang: en
 locale: en-US
 language_name: English
 translation_key: simple-snake-installation
-classes: wide
-author_profile: true
 ---
 
-Use the [source setup]({{ site.baseurl }}{% link pages/getting-started.md %}) to experiment with the code, or install a separate copy for everyday use. The installer manages its own application files and private Python environment.
+Use the [source setup]({{ '/pages/getting-started/' | relative_url }}) to experiment with the code, or install a separate copy for everyday use. The installer manages its own application files and private Python environment.
+
+[Windows](#windows){: .btn}
+[Linux](#linux){: .btn}
+[Windows DLL troubleshooting](#recover-from-a-pytorch-dll-error)
 
 ## Prerequisites
 
@@ -87,4 +89,4 @@ Use the same `--destination` on later operations. Paths containing spaces are su
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})
