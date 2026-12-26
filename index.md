@@ -1,8 +1,6 @@
 ---
 title: "Simple Snake"
 layout: single
-classes: wide
-author_profile: true
 lang: en
 locale: en-US
 language_name: English
@@ -10,35 +8,29 @@ translation_key: simple-snake-home
 permalink: /
 ---
 
-![SimpleSnake App](/pages/images/app-screenshot.png)
+## Can a snake learn to beat your high score?
+{: #get-playing}
 
-**Can you teach a computer to beat your high score at Snake?**
+Play a round with the arrow keys, then hand the controls to a neural network. Watch it chase food, crash and try again. Everything runs on your Windows or Linux desktop without an account, API key or dedicated GPU.
 
-Simple Snake is the classic game with a twist: play it yourself, or put a little AI in charge and watch it learn from its own mistakes. It starts with a fresh neural network, tries moves, collects food and crashes into walls. A live chart shows its progress, one game at a time.
+[Get started]({{ '/pages/getting-started/' | relative_url }}){: .btn}
+[Play and train]({{ '/pages/playing-and-training/' | relative_url }}){: .btn}
 
-The AI runs on your computer. No cloud account, API key or dedicated graphics card is required.
+[![The desktop app shows the snake beside a live chart of scores and the running mean over 102 games.]({{ '/pages/images/app-screenshot.png' | relative_url }})]({{ '/pages/images/app-screenshot.png' | relative_url }})
 
-## Get playing
+In this run, the snake scored **42** in its best game but averaged **4.11**. Follow the gold line to see whether a good streak lifts the average. [Learn to read the chart]({{ '/pages/playing-and-training/' | relative_url }}#read-the-chart).
 
-- [Get started on Windows or Linux]({{ site.baseurl }}{% link pages/getting-started.md %}) — prerequisites and running from source.
-- [Install the desktop app]({{ site.baseurl }}{% link pages/installation.md %}) — set up a separate local copy.
-- [Play and train]({{ site.baseurl }}{% link pages/playing-and-training.md %}) — controls, scores and your first AI session.
+## Try a different strategy
+{: #give-your-snake-a-different-brain}
 
-## Give your snake a different brain
+What happens if the snake spends 120 games exploring instead of 80? Change one number in a Python file and compare the mean scores after 150 games. Each session starts with a fresh network, so try each setting a few times.
 
-What happens if you reward food more generously? Does a bigger neural network make a better player? Should the snake spend more time trying random moves?
+[Experiments]({{ '/pages/experiments/' | relative_url }}){: .btn}
+[How it learns]({{ '/docs/architecture.html' | relative_url }}#a-training-step){: .btn}
 
-[Try some AI experiments]({{ site.baseurl }}{% link pages/experiments.md %}) and find out. For now, training settings live in two small Python files rather than in the game window. You can play and watch the AI without changing any code.
+## Project resources
+{: #under-the-hood}
 
-This is reinforcement learning: the snake receives feedback for what it does, and a neural network learns to estimate which moves are worth taking. Simple Snake adapts Patrick Loeber's Snake AI into a Qt desktop application with an embedded training chart.
-
-## Under the hood
-
-- [How the AI and app work]({{ site.baseurl }}{% link pages/architecture.md %}) — the learning loop and application structure.
-- [Development and testing]({{ site.baseurl }}{% link pages/development.md %}) — work on the code and run the tests.
-- [Changelog]({{ site.baseurl }}{% link CHANGELOG.md %}) — what's changed.
-- [License and credits]({{ site.baseurl }}{% link pages/credits.md %}) — upstream project and licensing.
-
-[Browse the source code](https://github.com/{{ site.repository }}).
-
-**Development status:** Windows scripts are included, but native Windows desktop validation remains pending. The application has been tested on Linux. Training is stochastic, so improvement is not guaranteed.
+- [Install, upgrade or uninstall]({{ '/pages/installation/' | relative_url }}) a separate desktop copy. Linux has been tested. Native Windows desktop validation is pending.
+- [Development and testing]({{ '/pages/development/' | relative_url }}) · [Source on GitHub](https://github.com/{{ site.repository }}) · [Changelog]({{ '/CHANGELOG/' | relative_url }})
+- [Licenses and credits]({{ '/THIRD_PARTY_NOTICES.html' | relative_url }}) for Patrick Loeber’s Snake AI and the Plotly chart in this Qt adaptation.

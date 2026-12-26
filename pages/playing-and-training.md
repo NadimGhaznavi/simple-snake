@@ -4,9 +4,9 @@ lang: en
 locale: en-US
 language_name: English
 translation_key: simple-snake-playing-and-training
-classes: wide
-author_profile: true
 ---
+
+[Controls](#play-yourself) · [Train the AI](#train-the-ai) · [Read the chart](#read-the-chart) · [Rewards and checkpoints](#what-is-it-learning)
 
 ## Play yourself
 
@@ -51,8 +51,9 @@ The first positive record in a new session can overwrite a previous session's we
 
 AI games also have a total-move cutoff that grows with snake length; human games do not.
 
-Ready to change the rules of learning? See [AI experiments]({{ site.baseurl }}{% link pages/experiments.md %}).
+[Follow one move]({{ '/docs/architecture.html' | relative_url }}#a-training-step){: .btn}
+[Try an experiment]({{ '/pages/experiments/' | relative_url }}){: .btn}
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})

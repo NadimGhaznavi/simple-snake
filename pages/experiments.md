@@ -4,15 +4,15 @@ lang: en
 locale: en-US
 language_name: English
 translation_key: simple-snake-experiments
-classes: wide
-author_profile: true
 ---
 
-What makes a good AI snake? There is no magic setting. The fun is finding out what happens when you change one thing and watch the results.
+Can a smaller network learn just as well? Pick a challenge, change one setting and compare the results with the original snake.
+
+[Training settings](#the-ais-settings) · [Rewards](#the-snakes-rewards) · [Four challenges](#four-challenges) · [Compare runs](#run-a-fair-experiment)
 
 ## Before you start
 
-Run from a source folder using the [getting-started guide]({{ site.baseurl }}{% link pages/getting-started.md %}). The current game window does not have controls for training hyperparameters. Instead, open two small Python files in a text editor:
+Run from a source folder using the [getting-started guide]({{ '/pages/getting-started/' | relative_url }}). The current game window does not have controls for training hyperparameters. Instead, open two small Python files in a text editor:
 
 - `simplesnake/constants/DTraining.py` — neural network, learning, memory and exploration.
 - `simplesnake/constants/DGame.py` — rewards and game rules.
@@ -75,8 +75,8 @@ Try to predict what will happen before starting. Unexpected results are often th
 
 ## Want to see the code that does the learning?
 
-The [application structure guide]({{ site.baseurl }}{% link pages/architecture.md %}) explains how the 11 observations enter the neural network, how it chooses among three moves, and how feedback updates its predictions. The [development guide]({{ site.baseurl }}{% link pages/development.md %}) shows how to run the tests.
+The [application structure guide]({{ '/docs/architecture.html' | relative_url }}) explains how the 11 observations enter the neural network, how it chooses among three moves, and how feedback updates its predictions. The [development guide]({{ '/pages/development/' | relative_url }}) shows how to run the tests.
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})

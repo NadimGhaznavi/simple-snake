@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "simple-snake"
-version = "0.0.0"
+version = "0.5.0"
 description = "A small PySide6 Snake game with embedded AI training charts"
 readme = "README.md"
 requires-python = ">=3.12,<3.16"

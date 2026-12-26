@@ -4,17 +4,18 @@ lang: en
 locale: en-US
 language_name: English
 translation_key: simple-snake-getting-started
-classes: wide
-author_profile: true
 ---
 
-Run Simple Snake from its source folder if you want to play, watch the AI or experiment with its learning settings.
+Run Simple Snake from its source folder to play, watch the AI or change its learning settings. Check the prerequisites, then follow the steps for your desktop.
+
+[Windows](#windows-your-first-launch){: .btn}
+[Linux](#linux-your-first-launch){: .btn}
 
 ## Prerequisites
 
 - A Windows or Linux computer with a graphical desktop and a supported 64-bit Python environment.
 - [Python](https://www.python.org/downloads/) 3.12–3.15 with pip and venv. On Windows, use the standard 64-bit (x86-64) build; the commands below use 3.15. Python 3.13 has been tested on Linux. Check with `py -3.15 --version` on Windows or `python3 --version` on Linux.
-- On Windows, the latest [Microsoft Visual C++ x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe), required by PyTorch. Install it or choose **Repair**, and restart Windows if requested. For a PyTorch DLL error such as `[WinError 126]` loading `shm.dll`, see [installation recovery]({{ site.baseurl }}{% link pages/installation.md %}#recover-from-a-pytorch-dll-error).
+- On Windows, the latest [Microsoft Visual C++ x64 Redistributable](https://aka.ms/vc14/vc_redist.x64.exe), required by PyTorch. Install it or choose **Repair**, and restart Windows if requested. For a PyTorch DLL error such as `[WinError 126]` loading `shm.dll`, see [installation recovery]({{ '/pages/installation/' | relative_url }}#recover-from-a-pytorch-dll-error).
 - Internet access for the initial dependency download, sufficient free disk space for Python packages (including PyTorch), and a writable folder.
 - The project source: open the [GitHub repository](https://github.com/{{ site.repository }}), select the desired branch or release, choose **Code → Download ZIP**, and extract it. Git is optional.
 
@@ -54,12 +55,13 @@ For subsequent launches, run `./scripts/run.sh` again.
 
 Choose **Play yourself**, reduce **Speed** if necessary, and press **Start**. Collect food using the arrow keys or WASD. Then choose **Train AI** and press **Start** to watch the computer take over.
 
-Next: [Controls and training]({{ site.baseurl }}{% link pages/playing-and-training.md %}) or [experiment with the AI]({{ site.baseurl }}{% link pages/experiments.md %}).
+[Controls and training]({{ '/pages/playing-and-training/' | relative_url }}){: .btn}
+[AI experiments]({{ '/pages/experiments/' | relative_url }}){: .btn}
 
-If you want a separate installed copy instead, see the [installation guide]({{ site.baseurl }}{% link pages/installation.md %}).
+If you want a separate installed copy instead, see the [installation guide]({{ '/pages/installation/' | relative_url }}).
 
-The launch command also supports `--help`, `--version` and `--language en`. English is currently the only included translation. For display-free tests, see [Development and testing]({{ site.baseurl }}{% link pages/development.md %}).
+The launch command also supports `--help`, `--version` and `--language en`. English is currently the only included translation. For display-free tests, see [Development and testing]({{ '/pages/development/' | relative_url }}).
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})

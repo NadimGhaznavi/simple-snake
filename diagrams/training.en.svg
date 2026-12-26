@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024" xml:lang="en">
+  <title>How the snake learns from one move</title>
+  <desc>In this example, food is one square ahead. The agent goes straight. The snake grows, the score rises by one and the agent receives a reward of ten. It updates the network and saves the move for replay before observing the board again.</desc>
+  <!-- TrainingSession.step coordinates Agent.observe, choose_action and learn
+       with SnakeGame.step. DGame supplies the default reward. -->
+  <g text-anchor="middle">
+    <g id="observe">
+      <rect class="internal" x="46" y="210" width="360" height="310" rx="28"/>
+      <text x="226" y="272">Read the board</text>
+      <g transform="translate(137 328)">
+        <rect class="internal" width="36" height="36" rx="7"/>
+        <rect class="internal" x="48" width="36" height="36" rx="7"/>
+        <rect class="internal" x="96" width="36" height="36" rx="7"/>
+        <circle class="internal" cx="162" cy="18" r="13"/>
+      </g>
+      <text class="note" x="226" y="433">Food is one square</text>
+      <text class="note" x="226" y="472">ahead of the snake.</text>
+    </g>
+    <g id="choose">
+      <rect class="internal" x="580" y="210" width="376" height="310" rx="28"/>
+      <text x="768" y="272">Choose a move</text>
+      <use xlink:href="#agent" x="722" y="300" width="92" height="92"/>
+      <text class="note" x="768" y="433">Explore or pick the</text>
+      <text class="note" x="768" y="472">highest prediction.</text>
+    </g>
+    <g id="step">
+      <rect class="internal" x="1130" y="210" width="360" height="310" rx="28"/>
+      <text x="1310" y="272">Eat the food</text>
+      <g transform="translate(1220 328)">
+        <rect class="internal" width="36" height="36" rx="7"/>
+        <rect class="internal" x="48" width="36" height="36" rx="7"/>
+        <rect class="internal" x="96" width="36" height="36" rx="7"/>
+        <rect class="internal" x="144" width="36" height="36" rx="7"/>
+      </g>
+      <text class="note" x="1310" y="433">Score +1</text>
+      <text class="accent" x="1310" y="472">Reward +10</text>
+    </g>
+    <g id="learn">
+      <rect class="internal" x="406" y="589" width="724" height="194" rx="28"/>
+      <use xlink:href="#book" x="446" y="640" width="92" height="92"/>
+      <text x="822" y="652">Learn from the result</text>
+      <text class="note" x="822" y="702">Update the network and save</text>
+      <text class="note" x="822" y="741">the transition for replay.</text>
+    </g>
+    <g id="move-flow">
+      <path class="link" d="M414 366H570"/>
+      <text class="label" x="493" y="341">11 inputs</text>
+      <path class="link" d="M964 366H1120"/>
+      <text class="label" x="1043" y="341">Straight</text>
+      <path class="link" d="M1310 528V660Q1310 686 1284 686H1140"/>
+      <text class="label" x="1310" y="742">Reward and new state</text>
+      <path class="link" d="M398 686H252Q226 686 226 660V530"/>
+      <text class="label" x="226" y="742">Next move</text>
+    </g>
+  </g>
+</svg>
