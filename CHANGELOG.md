@@ -8,6 +8,8 @@ translation_key: simple-snake-changelog
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-26 @ 06:19
+
 ### Summary
 
 The refreshed website puts setup, controls and experiments within easy reach and illustrates how the snake learns from a move. SimpleSnake now tracks development tasks in DevLog.
