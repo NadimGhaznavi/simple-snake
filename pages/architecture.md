@@ -5,13 +5,13 @@ locale: en-US
 language_name: English
 translation_key: simple-snake-architecture
 permalink: /docs/architecture.html
-classes: wide
-author_profile: true
 ---
 
 ## Overview
 
-The AI has a surprisingly small brain: 11 inputs, one hidden layer of 256 neurons with a ReLU activation, and three outputs predicting the value of moving straight, turning right or turning left. It learns by updating those predictions using rewards and future value estimates. For an introduction to neural networks, have a look at this excellent [3Blue1Brown youtube video](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi), heads up it's 18:40 long.
+The snake sees just 11 signals. Three warn of danger, four describe its heading and four locate food relative to its head. A neural network with one hidden layer of 256 neurons and a ReLU activation estimates the value of three moves — straight, right and left.
+
+[Training step](#a-training-step) · [Python packages](#python-class-organization) · [Threads](#thread-ownership-and-shutdown) · [Training chart](#training-chart)
 
 ### How the application starts
 
@@ -29,7 +29,7 @@ The startup path connects the launcher to the Python classes:
 
 ## Changing the brain
 
-If you want to try changing the brain or its rewards first, start with [AI experiments]({{ site.baseurl }}{% link pages/experiments.md %}). The rest of this page explains the implementation.
+Try changing the size of the network or the reward for food in [AI experiments]({{ '/pages/experiments/' | relative_url }}). For a visual introduction, watch [3Blue1Brown’s guide to neural networks](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) (18 minutes, 40 seconds).
 
 ## Python class organization
 
@@ -45,6 +45,12 @@ The application categorizes its classes into *Activity*, *Interface*, and *Entit
 | `scripts` | Platform launchers and the adapted BMForge install/upgrade/uninstall helper |
 
 ## A training step
+
+Suppose the snake moves straight into a piece of food. The player sees **one point** on the scoreboard. The agent receives a **reward of ten** and uses it to adjust its predictions before the next move.
+
+[![The agent reads 11 inputs, moves straight, earns a reward of ten for food and updates the network before the next move.]({{ '/pages/images/training.en.svg' | relative_url }})]({{ '/pages/images/training.en.svg' | relative_url }})
+
+[Open the full diagram]({{ '/pages/images/training.en.svg' | relative_url }}) · [Follow the code in TrainingSession.step](https://github.com/{{ site.repository }}/blob/main/simplesnake/activity/TrainingSession.py)
 
 1. `TrainingWorker` creates and owns one `TrainingSession` inside its thread.
 2. `Agent.observe()` reads `SnakeGame` and produces the 11 reference features:
@@ -131,4 +137,4 @@ MSI package. Native Windows desktop validation remains pending.
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})

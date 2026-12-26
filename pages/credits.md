@@ -5,8 +5,6 @@ locale: en-US
 language_name: English
 translation_key: simple-snake-credits
 permalink: /THIRD_PARTY_NOTICES.html
-classes: wide
-author_profile: true
 ---
 
 The Snake rules, 11-feature observation, exploration schedule, and Q-learning
@@ -56,4 +54,4 @@ SOFTWARE.
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})

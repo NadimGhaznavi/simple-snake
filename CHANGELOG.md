@@ -4,20 +4,23 @@ lang: en
 locale: en-US
 language_name: English
 translation_key: simple-snake-changelog
-classes: wide
-author_profile: true
 ---
 
 ## [Unreleased]
 
 ### Summary
 
-SimpleSnake now tracks development tasks in DevLog and includes templates for project diagrams and artwork.
+The refreshed website puts setup, controls and experiments within easy reach and illustrates how the snake learns from a move. SimpleSnake now tracks development tasks in DevLog.
 
 ### Changed
 
 - Updated the BMForge manager and six existing skills to BMForge 0.39.3, including GitHub Pages 0.2.0 and Installation 0.6.0.
 - Added the DevLog and Graphics skills to the project.
+- Switched the documentation to the Bear & Moose theme and added a training diagram, platform shortcuts and an annotated example of the score chart.
+
+### Fixed
+
+- Corrected the Python package version for this release. Earlier packages reported `0.0.0`.
 
 ## [0.4.6] - 2026-11-28 @ 14:36
 
@@ -121,4 +124,4 @@ Port the AI Snake game to a portable Qt desktop application with clear game and 
 
 ---
 
-[Documentation index]({{ site.baseurl }}{% link index.md %})
+[Documentation index]({{ '/' | relative_url }})
