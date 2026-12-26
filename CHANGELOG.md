@@ -10,11 +10,16 @@ author_profile: true
 
 ## [Unreleased]
 
+### Summary
+
+SimpleSnake now tracks development tasks in DevLog and includes templates for project diagrams and artwork.
+
+### Changed
+
+- Updated the BMForge manager and six existing skills to BMForge 0.39.3, including GitHub Pages 0.2.0 and Installation 0.6.0.
+- Added the DevLog and Graphics skills to the project.
+
 ## [0.4.6] - 2026-11-28 @ 14:36
-
-## [0.4.5] - 2026-11-28 @ 14:34
-
-## [0.4.4] - 2026-11-28 @ 14:31
 
 ### Added
 
